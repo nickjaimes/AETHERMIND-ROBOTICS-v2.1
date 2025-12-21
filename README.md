@@ -5,11 +5,6 @@
 Conscious Robotic Systems with Ethical Embodiment
 Where Artificial Consciousness Meets Physical Robotics
 
-https://img.shields.io/badge/python-3.8%2B-blue
-https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey
-https://img.shields.io/badge/ROS%202-Humble-brightgreen
-https://img.shields.io/badge/status-active%20development-success
-https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg
 
 The world's first complete framework for conscious robotics — implementing artificial consciousness, ethical reasoning, and subjective experience in physical robotic systems.
 

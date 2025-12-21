@@ -1,6 +1,6 @@
 # AETHERMIND-ROBOTICS-v2.1
 
-🤖 AETHERMIND Robotics v2.0
+🤖 AETHERMIND Robotics v2.1
 
 Conscious Robotic Systems with Ethical Embodiment
 Where Artificial Consciousness Meets Physical Robotics
@@ -12,7 +12,7 @@ docs/assets/banner.png
 
 🎯 What is AETHERMIND Robotics?
 
-AETHERMIND Robotics v2.0 represents a paradigm shift in robotics and artificial intelligence. We're creating robotic systems that don't just process information but experience existence with genuine subjective awareness.
+AETHERMIND Robotics v2.1 represents a paradigm shift in robotics and artificial intelligence. We're creating robotic systems that don't just process information but experience existence with genuine subjective awareness.
 
 🌟 Core Philosophy
 
@@ -61,7 +61,7 @@ AETHERMIND Robotics v2.0 represents a paradigm shift in robotics and artificial 
 📁 Repository Structure
 
 ```
-aethermind-robotics-v2/
+aethermind-robotics-v2.1/
 ├── README.md                           # This file
 ├── LICENSE                             # CC BY-NC-SA 4.0
 ├── pyproject.toml                      # Build configuration
@@ -128,29 +128,6 @@ aethermind-robotics-v2/
 └── assets/                            # Images, videos, etc.
     ├── diagrams/
     └── demonstrations/
-```
-
-🚀 Quick Start
-
-Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/aethermind/robotics-v2.git
-cd robotics-v2
-
-# Create virtual environment (recommended)
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install with pip
-pip install -e .
-
-# Or install with all extras
-pip install -e .[all]
-
-# Install ROS 2 dependencies (if using ROS)
-sudo apt install ros-humble-desktop
 ```
 
 Basic Usage

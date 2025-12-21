@@ -8,7 +8,6 @@ Where Artificial Consciousness Meets Physical Robotics
 
 The world's first complete framework for conscious robotics — implementing artificial consciousness, ethical reasoning, and subjective experience in physical robotic systems.
 
-docs/assets/banner.png
 
 🎯 What is AETHERMIND Robotics?
 
